@@ -1,0 +1,93 @@
+{
+ "T9": {
+  "upper_arm_mm": 331.06684683804144,
+  "forearm_mm": 276.49315316195856,
+  "ratio": 1.1973781015984717,
+  "hold_left_out": 0.0,
+  "flag": false
+ },
+ "T12": {
+  "upper_arm_mm": 330.14136143526827,
+  "forearm_mm": 277.4186385647318,
+  "ratio": 1.190047514987838,
+  "hold_left_out": 0.4480853508747307,
+  "flag": false
+ },
+ "T6": {
+  "upper_arm_mm": 320.4821872796849,
+  "forearm_mm": 303.67781272031516,
+  "ratio": 1.0553361946624875,
+  "hold_left_out": 0.0007619047619047637,
+  "flag": false
+ },
+ "T13": {
+  "upper_arm_mm": 283.0924538500287,
+  "forearm_mm": 248.10754614997143,
+  "ratio": 1.1410070279720965,
+  "hold_left_out": 0.14306284770899833,
+  "flag": false
+ },
+ "T1": {
+  "upper_arm_mm": 317.5536070002468,
+  "forearm_mm": 263.4463929997533,
+  "ratio": 1.2053822539925387,
+  "hold_left_out": 0.0,
+  "flag": false
+ },
+ "T2": {
+  "upper_arm_mm": 301.78984112512086,
+  "forearm_mm": 262.6101588748791,
+  "ratio": 1.1491933229776876,
+  "hold_left_out": 0.0,
+  "flag": false
+ },
+ "T4": {
+  "upper_arm_mm": 300.85134202124624,
+  "forearm_mm": 273.50865797875383,
+  "ratio": 1.0999700859364254,
+  "hold_left_out": 0.0,
+  "flag": false
+ },
+ "T5": {
+  "upper_arm_mm": 302.6401377602023,
+  "forearm_mm": 238.51986223979765,
+  "ratio": 1.2688257276282546,
+  "hold_left_out": 0.04445204146349146,
+  "flag": false
+ },
+ "T7": {
+  "upper_arm_mm": 305.6244439726474,
+  "forearm_mm": 275.37555602735273,
+  "ratio": 1.109845944141426,
+  "hold_left_out": 0.05340007682124671,
+  "flag": false
+ },
+ "T3": {
+  "upper_arm_mm": 311.0592888545604,
+  "forearm_mm": 296.5007111454396,
+  "ratio": 1.049101324758643,
+  "hold_left_out": 0.0,
+  "flag": false
+ },
+ "T8": {
+  "upper_arm_mm": 284.41430010401314,
+  "forearm_mm": 256.7456998959869,
+  "ratio": 1.1077665574116153,
+  "hold_left_out": 0.01751991962574415,
+  "flag": false
+ },
+ "T10": {
+  "upper_arm_mm": 334.35251053952516,
+  "forearm_mm": 296.44748946047497,
+  "ratio": 1.127864199990481,
+  "hold_left_out": 0.030905972243879618,
+  "flag": false
+ },
+ "T11": {
+  "upper_arm_mm": 304.0284714722152,
+  "forearm_mm": 286.93152852778474,
+  "ratio": 1.0595854454620344,
+  "hold_left_out": 0.0,
+  "flag": false
+ }
+}

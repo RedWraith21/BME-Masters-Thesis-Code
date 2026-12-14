@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Outputs the scripts write (results, workbooks, figures, intermediate files)
+*.pkl
+*.xlsx
+*.png
+*.gif
+*.mp4
+
+# Participant data (not shared)
+data/
+source_data/
+outputs/
+*.trc
+*.mot
+*.c3d
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

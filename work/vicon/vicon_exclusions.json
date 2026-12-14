@@ -1,0 +1,277 @@
+{
+ "_note": "Marker frames dropped before the OpenSim conversion (opensim_setup.py --exclude). Each stretch is where QA found the marker leaving its path inside the throw window (drive-line start to release + 10): more than 20 mm off the straight line between the frames two before and two after, extended to the neighboring frames above 10 mm. T3 Drive 10 RASI 989-1001 and T3 Drive 09 STRN 1019-1028 were set by inspection (a 45 mm and a 40 mm excursion lasting 10-13 frames). Frame numbers are the trial's own (Nexus) frame numbers, both ends included.",
+ "T3 Drive 01": {
+  "RWRB": [
+   [
+    1005,
+    1008
+   ],
+   [
+    1026,
+    1029
+   ]
+  ]
+ },
+ "T3 Drive 06": {
+  "STRN": [
+   [
+    1900,
+    1904
+   ]
+  ]
+ },
+ "T3 Drive 07": {
+  "STRN": [
+   [
+    1034,
+    1042
+   ]
+  ],
+  "LHEE": [
+   [
+    947,
+    947
+   ]
+  ],
+  "RWRB": [
+   [
+    1002,
+    1005
+   ],
+   [
+    1043,
+    1046
+   ]
+  ]
+ },
+ "T3 Drive 08": {
+  "RWRB": [
+   [
+    1093,
+    1096
+   ],
+   [
+    1114,
+    1118
+   ]
+  ]
+ },
+ "T3 Drive 09": {
+  "STRN": [
+   [
+    1019,
+    1028
+   ]
+  ],
+  "LTOE": [
+   [
+    1061,
+    1061
+   ]
+  ],
+  "RWRB": [
+   [
+    892,
+    899
+   ],
+   [
+    932,
+    935
+   ]
+  ]
+ },
+ "T3 Drive 10": {
+  "RASI": [
+   [
+    989,
+    1001
+   ]
+  ],
+  "LHEE": [
+   [
+    916,
+    920
+   ]
+  ],
+  "RWRB": [
+   [
+    1055,
+    1058
+   ],
+   [
+    1092,
+    1095
+   ]
+  ]
+ },
+ "T3 Drive 11": {
+  "STRN": [
+   [
+    1135,
+    1135
+   ]
+  ]
+ },
+ "T3 Drive 13": {
+  "LFRM": [
+   [
+    980,
+    983
+   ]
+  ],
+  "LWRA": [
+   [
+    980,
+    991
+   ]
+  ]
+ },
+ "T3 Drive 14": {
+  "RTOE": [
+   [
+    1285,
+    1288
+   ]
+  ],
+  "LFRM": [
+   [
+    988,
+    988
+   ]
+  ]
+ },
+ "T6 Drive 1": {
+  "RWRA": [
+   [
+    1927,
+    1934
+   ]
+  ],
+  "RASI": [
+   [
+    1760,
+    1760
+   ],
+   [
+    1768,
+    1770
+   ]
+  ],
+  "LWRB": [
+   [
+    1954,
+    1986
+   ]
+  ]
+ },
+ "T6 Drive 6": {
+  "LWRB": [
+   [
+    1480,
+    1485
+   ]
+  ]
+ },
+ "T6 Drive 7": {
+  "LASI": [
+   [
+    2066,
+    2070
+   ]
+  ]
+ },
+ "T6 Drive 9": {
+  "RWRA": [
+   [
+    1207,
+    1211
+   ],
+   [
+    1221,
+    1223
+   ]
+  ],
+  "LWRB": [
+   [
+    1,
+    1081
+   ],
+   [
+    1097,
+    1141
+   ]
+  ]
+ },
+ "T6 Drive 13": {
+  "RWRB": [
+   [
+    960,
+    961
+   ]
+  ],
+  "LWRB": [
+   [
+    967,
+    995
+   ]
+  ]
+ },
+ "T6 Drive 11": {
+  "LHEE": [
+   [
+    1256,
+    1276
+   ],
+   [
+    1414,
+    1414
+   ]
+  ],
+  "LTOE": [
+   [
+    1256,
+    1276
+   ],
+   [
+    1414,
+    1414
+   ]
+  ]
+ },
+ "T6 Drive 14": {
+  "RWRB": [
+   [
+    2263,
+    2267
+   ]
+  ],
+  "RWRA": [
+   [
+    2266,
+    2272
+   ]
+  ],
+  "LWRB": [
+   [
+    2239,
+    2249
+   ]
+  ],
+  "LWRA": [
+   [
+    2247,
+    2272
+   ]
+  ],
+  "_last_frame": 2294
+ },
+ "T6 Drive 15": {
+  "LWRB": [
+   [
+    1017,
+    1158
+   ]
+  ],
+  "_note": "RWRA and RWRB not recorded in this trial (no trajectory matches them): right wrist and forearm metrics are not measurable from Vicon for this drive."
+ }
+}
